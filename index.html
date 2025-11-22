@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Campus Quest</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- Home Screen -->
+    <div id="homeScreen" class="screen">
+        <img src="assets/logo/logo.png" alt="Campus Quest Logo" id="logo">
+        <h1>Welcome to Campus Quest!</h1>
+        <button id="startGameBtn">Start Game</button>
+    </div>
+
+    <!-- Character Selection -->
+    <div id="characterSelection" class="screen" style="display:none;">
+        <h2>Select Your Character</h2>
+        <div id="charactersContainer">
+            <div class="characterOption" data-index="0">
+                <img src="assets/characters/frogzie.png" alt="Frogzie">
+                <p>Frogzie - Suggests solutions</p>
+            </div>
+            <div class="characterOption" data-index="1">
+                <img src="assets/characters/waddles.png" alt="Waddles">
+                <p>Waddles - Fast and solves small tasks</p>
+            </div>
+            <div class="characterOption" data-index="2">
+                <img src="assets/characters/nibbles.png" alt="Nibbles">
+                <p>Nibbles - Can do 2 tasks at once</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Canvas for Map & Mini-Games -->
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+    <script src="game.js"></script>
+</body>
+</html>
